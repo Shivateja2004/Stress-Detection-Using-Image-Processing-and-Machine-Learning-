@@ -1,0 +1,13 @@
+opencv-python
+numpy
+pandas
+scikit-learn
+xgboost
+tensorflow
+keras
+lime
+matplotlib
+seaborn
+imutils
+mtcnn
+joblib
